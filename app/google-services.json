@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "343339710874",
+    "firebase_url": "https://post8423-ab03e-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "post8423-ab03e",
+    "storage_bucket": "post8423-ab03e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:343339710874:android:a521649cfbc2c68a60e223",
+        "android_client_info": {
+          "package_name": "com.kukuh.post8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4KfIF8IM7HWp1rnsphVzXf4pkYeuEE4A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
